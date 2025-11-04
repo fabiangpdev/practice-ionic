@@ -15,7 +15,8 @@ export class AppComponent {
   public appPages = [
     { title: 'Home', url: '/home', icon: 'home' },
     { title: 'Info User', url: '/info-usuario', icon: 'heart-sharp' },
-    { title: 'Products', url: '/products', icon: 'images' }
+    { title: 'Marketplace', url: '/market', icon: 'images' },
+    { title: 'Create Products', url: '/create-product', icon: 'images' }
   ];
   public labels = ['Family', 'Friends', 'Notes', 'Work', 'Travel', 'Reminders'];
   constructor() {
