@@ -1,6 +1,6 @@
 <app-page-header title="Home"></app-page-header>
 
-<ion-content [fullscreen]="true" class="content">
+<ion-content [fullscreen]="true">
   <ion-header class="header">
     <div class="image-container">
       <img [src]="enterprise.avatarUrl" alt="">
@@ -13,26 +13,28 @@
   <main class="main">
     <ion-list class="list-input">
       <ion-item>
-        <ion-input label="Usuario" placeholder="{{ enterprise.username }}"
+        <ion-input label="Usuario:" placeholder="{{ enterprise.username }}" class="bold-label"
           [(ngModel)]="enterprise.username"></ion-input>
       </ion-item>
 
       <ion-item>
-        <ion-input label="Dirección de Entrega" placeholder="{{ enterprise.address }}"
+        <ion-input label="Dirección de Entrega:" placeholder="{{ enterprise.address }}" class="bold-label"
           [(ngModel)]="enterprise.address"></ion-input>
       </ion-item>
 
       <ion-item>
-        <ion-input label="Pais y Ciudad" placeholder="{{ enterprise.country }}"
+        <ion-input label="Pais y Ciudad:" placeholder="{{ enterprise.country }}" class="bold-label"
           [(ngModel)]="enterprise.country"></ion-input>
       </ion-item>
 
       <ion-item>
-        <ion-input label="Idioma" placeholder="{{ enterprise.language }}" [(ngModel)]="enterprise.language"></ion-input>
+        <ion-input label="Idioma:" placeholder="{{ enterprise.language }}" class="bold-label"
+          [(ngModel)]="enterprise.language"></ion-input>
       </ion-item>
 
       <ion-item>
-        <ion-input label="Moneda" placeholder="{{ enterprise.currency }}" [(ngModel)]="enterprise.currency"></ion-input>
+        <ion-input label="Moneda:" placeholder="{{ enterprise.currency }}" class="bold-label"
+          [(ngModel)]="enterprise.currency"></ion-input>
       </ion-item>
     </ion-list>
   </main>

@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ViewChild } from '@angular/core';
 import { CommonModule, DecimalPipe } from '@angular/common';
 import { ModalController } from '@ionic/angular';
 import { 
@@ -15,7 +15,8 @@ import {
   IonLabel, 
   IonCard, 
   IonCardContent, 
-  IonFooter 
+  IonFooter ,
+  IonModal
 } from '@ionic/angular/standalone';
 import { Product } from 'src/types/types';
 import { ProductService } from 'src/app/services/product-service/product-service';
@@ -47,10 +48,11 @@ import { ProductService } from 'src/app/services/product-service/product-service
 })
 export class CartModalShopComponent implements OnInit {
   cartProducts: Product[] = [];
+  @ViewChild(IonModal) modal!: IonModal;
 
   constructor(
-    private modalController: ModalController,
-    private productService: ProductService
+    private productService: ProductService,
+    private modalController: ModalController
   ) { }
 
   ngOnInit() {

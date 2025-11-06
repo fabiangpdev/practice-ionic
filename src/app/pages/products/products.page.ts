@@ -12,7 +12,7 @@ import { ProductService } from 'src/app/services/product-service/product-service
   templateUrl: './products.page.html',
   styleUrls: ['./products.page.scss'],
   standalone: true,
-  imports: [IonContent, IonTitle, CommonModule, FormsModule, ProductCardComponent, PageHeaderComponent]
+  imports: [IonContent, IonTitle, CommonModule, FormsModule, ProductCardComponent, PageHeaderComponent, ]
 })
 export class ProductsPage implements OnInit {
 

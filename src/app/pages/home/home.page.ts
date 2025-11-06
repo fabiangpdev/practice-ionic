@@ -23,7 +23,6 @@ type Enterprise = {
 export class HomePage {
 
   public titleEnterprise: string = "ARDIDAS S.A.S."
-
   public enterprise: Enterprise = {
     username: "Rogelio",
     address: "calle falsa 123",
